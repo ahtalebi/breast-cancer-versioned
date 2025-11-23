@@ -1,0 +1,18 @@
+# Core ML (v1.0 baseline)
+numpy==2.1.1
+pandas==2.2.2
+scikit-learn==1.5.1
+
+# Visualization
+matplotlib==3.9.0
+seaborn==0.13.2
+
+# Model persistence
+joblib==1.4.2
+
+
+# v2.0 will add:
+# xgboost==2.0.3
+
+# v3.0 will add:
+# optuna==3.3.0  # Hyperparameter tuning
